@@ -1,0 +1,13 @@
+{
+  "name": "atlas-brain-validator",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "validate": "node src/validate-vault.mjs ../Atlas-Brain"
+  },
+  "dependencies": {
+    "js-yaml": "4.3.1"
+  }
+}
